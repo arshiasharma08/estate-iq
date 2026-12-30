@@ -1,5 +1,13 @@
 # EstateIQ
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://estateiq-dfw.streamlit.app)
+
+## Live Application
+
+Explore the interactive dashboard: [Launch EstateIQ](https://estateiq-dfw.streamlit.app)
+
+The public demonstration uses synthetic housing data to showcase the platform's analytics, forecasting, and investment modeling capabilities.
+
 ### Real Estate Intelligence & Investment Analytics
 
 EstateIQ is an interactive real estate analytics platform designed to analyze housing market trends, forecast future home values, and evaluate real estate investment opportunities across the Dallas-Fort Worth metropolitan area.
